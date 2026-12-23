@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Chandana P — Computer Science Engineering student exploring software development, data, AI and DevOps.">
+  <meta name="theme-color" content="#142b4a">
+  <title>Chandana P | Computer Science Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <style>
+    :root{--navy:#142b4a;--blue:#2d5f9a;--ink:#1e293b;--muted:#64748b;--line:#e2e8f0;--paper:#fff;--soft:#f4f7fb;--pale:#eaf1f9}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:84px}
+    body{margin:0;background:var(--paper);color:var(--ink);font-family:'DM Sans',sans-serif;line-height:1.7}
+    h1,h2,h3,h4,.navbar-brand{font-family:'Manrope',sans-serif}a{text-decoration:none}
+    .navbar{background:rgba(255,255,255,.97);border-bottom:1px solid var(--line);box-shadow:0 3px 16px rgba(20,43,74,.04)}
+    .navbar-brand{font-weight:800;color:var(--navy)!important;letter-spacing:-.5px}.navbar-brand span{color:var(--blue)}
+    .nav-link{color:#475569!important;font-size:.91rem;font-weight:600;padding:.65rem .75rem!important}.nav-link:hover{color:var(--blue)!important}
+    .navbar-toggler{border:1px solid var(--line)}
+    .hero{position:relative;overflow:hidden;background:radial-gradient(circle at 82% 18%,rgba(104,166,222,.24),transparent 28%),radial-gradient(circle at 12% 92%,rgba(69,119,174,.22),transparent 32%),linear-gradient(118deg,#10243e 0%,#173b63 58%,#24577e 100%);padding:145px 0 105px;border-bottom:1px solid #24496d}
+    .hero:before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.14;background-image:linear-gradient(rgba(255,255,255,.18) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.18) 1px,transparent 1px);background-size:42px 42px;mask-image:linear-gradient(90deg,black,transparent 78%)}
+    .hero>.container{position:relative;z-index:1}.hero h1{color:#ffffff !important; visibility:visible; opacity:1}.hero h2{color:#c6ddf4}.hero-copy{color:#e0eaf5}.hero .eyebrow{color:#e5f1ff;background:rgba(255,255,255,.10);border-color:rgba(255,255,255,.24)}.hero .text-secondary{color:#d4e4f5!important}.hero .text-secondary:hover{color:#fff!important}
+    .hero .primary-btn{background:#fff;color:#142b4a;border-color:#fff}.hero .primary-btn:hover{background:#eaf1f9;color:#142b4a}.hero .secondary-btn{color:#fff;border-color:rgba(255,255,255,.55);background:transparent}.hero .secondary-btn:hover{background:rgba(255,255,255,.12);color:#fff}
+    .eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--blue);background:var(--pale);border:1px solid #d8e4f2;border-radius:4px;padding:7px 12px;font-size:.78rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase}
+    .hero h1{font-size:clamp(2.65rem,6vw,4.5rem);font-weight:800;letter-spacing:-.055em;line-height:1.12;color:#ffffff!important;margin:22px 0 12px;text-shadow:0 2px 14px rgba(0,0,0,.18)}
+    .hero h2{font-size:1.35rem;font-weight:700;color:var(--blue)}.hero-copy{max-width:680px;color:#536278;font-size:1.04rem;margin:22px 0 28px}
+    .primary-btn,.secondary-btn{display:inline-flex;align-items:center;gap:9px;padding:11px 18px;border-radius:5px;font-weight:700;font-size:.92rem}
+    .primary-btn{background:var(--navy);color:#fff;border:1px solid var(--navy)}.primary-btn:hover{background:#203f68;color:#fff}
+    .secondary-btn{color:var(--navy);border:1px solid #b8c7d9;background:#fff}.secondary-btn:hover{background:var(--pale);color:var(--navy)}
+    .hero-panel{background:#fff;border:1px solid var(--line);border-radius:10px;padding:27px;box-shadow:0 14px 38px rgba(20,43,74,.07)}
+    .hero-panel .initials{width:66px;height:66px;border-radius:8px;background:var(--navy);color:#fff;display:grid;place-items:center;font:800 1.45rem Manrope;margin-bottom:19px}
+    .hero-panel h3{font-size:1.08rem;font-weight:800;color:var(--navy)}.quick-fact{display:flex;gap:12px;padding:11px 0;border-top:1px solid #edf1f5;color:#526176;font-size:.9rem}.quick-fact i{width:18px;color:var(--blue);padding-top:5px}
+    section{padding:82px 0;background-color:#fbfcfe}.section-kicker{color:var(--blue);font-size:.76rem;font-weight:800;text-transform:uppercase;letter-spacing:.13em;margin-bottom:8px}.section-heading{font-size:2rem;font-weight:800;letter-spacing:-.04em;color:var(--navy);margin-bottom:9px}.section-intro{color:var(--muted);max-width:720px;margin-bottom:34px}
+    .soft-section{background:linear-gradient(180deg,#f1f5fa 0%,#eaf0f7 100%)}
+    #skills{background:#fff}#projects{background:#f7f9fc}#achievements{background:#fbfcfe}#contact{background:linear-gradient(135deg,#eef3f9 0%,#f8fafc 100%)}.panel{height:100%;background:#fff;border:1px solid var(--line);border-radius:8px;padding:25px}.panel h3{font-size:1.08rem;font-weight:800;color:var(--navy);margin-bottom:12px}.panel p{color:#58677c;margin-bottom:0}.icon-heading{display:flex;align-items:center;gap:12px;margin-bottom:16px}.icon-box{width:39px;height:39px;border-radius:6px;background:var(--pale);color:var(--blue);display:grid;place-items:center;flex:0 0 39px}
+    .education-list{list-style:none;padding:0;margin:0}.education-list li{display:flex;justify-content:space-between;gap:15px;padding:10px 0;border-bottom:1px solid #edf1f5;color:#536278;font-size:.92rem}.education-list li:last-child{border-bottom:0}.education-list strong{color:var(--ink);text-align:right}
+    .skill-card{height:100%;padding:23px;background:#fff;border:1px solid var(--line);border-radius:8px}.skill-card h3{font-size:1rem;font-weight:800;color:var(--navy);margin-bottom:15px}.skill-card h3 i{color:var(--blue);margin-right:8px}.chips{display:flex;flex-wrap:wrap;gap:8px}.chip{font-size:.82rem;color:#40536d;background:#f2f5f9;border:1px solid #e2e8f0;border-radius:4px;padding:5px 10px}
+    .project-card{height:100%;background:#fff;border:1px solid var(--line);border-radius:8px;padding:23px;display:flex;flex-direction:column}.project-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:15px}.project-icon{width:42px;height:42px;border-radius:6px;background:var(--pale);color:var(--blue);display:grid;place-items:center;font-size:1.1rem}.project-type{font-size:.7rem;color:var(--blue);font-weight:800;letter-spacing:.09em;text-transform:uppercase}.project-card h3{font-size:1.1rem;color:var(--navy);font-weight:800;margin-bottom:10px}.project-card p{font-size:.91rem;color:#5d6b7f;margin-bottom:18px}.tech-list{margin-top:auto;padding-top:14px;border-top:1px solid #edf1f5;color:#526783;font-size:.8rem;line-height:1.8}
+    .cert-group{margin-bottom:35px}.cert-group-title{font-size:1.12rem;font-weight:800;color:var(--navy);padding-bottom:12px;border-bottom:1px solid var(--line);margin-bottom:17px}.cert-card{height:100%;display:flex;gap:13px;padding:17px;background:#fff;border:1px solid var(--line);border-radius:7px}.cert-card i{color:var(--blue);font-size:1.1rem;margin-top:3px;width:20px;flex:0 0 20px}.cert-card h4{font:700 .93rem 'DM Sans',sans-serif;color:#24364f;margin:0 0 5px}.cert-card p{font-size:.82rem;color:var(--muted);margin:0}.status-note{font-size:.76rem;color:#7b8798;margin-top:5px}
+    .achievement{background:var(--navy);color:#fff;border-radius:9px;padding:30px}.achievement .award-icon{font-size:1.7rem;color:#c8d9ef;margin-bottom:13px}.achievement h3{font-size:1.25rem;font-weight:800}.achievement p{color:#d7e1ed;margin:0}.achievement-stat{border-left:1px solid rgba(255,255,255,.25);padding-left:25px}.achievement-stat strong{display:block;font:800 2rem Manrope;color:#fff}.achievement-stat span{font-size:.82rem;color:#d7e1ed}
+    .contact-item{height:100%;display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:7px;padding:20px}.contact-item i{color:var(--blue);font-size:1.2rem;margin-top:4px}.contact-item h3{font:800 .9rem 'DM Sans',sans-serif;color:var(--navy);margin:0 0 5px}.contact-item a{color:#526783;overflow-wrap:anywhere;font-size:.88rem}.contact-item a:hover{color:var(--blue)}
+    footer{background:#10243e;color:#d7e1ed;padding:23px 0;font-size:.85rem}footer p{margin:0}
+    @media(max-width:767px){.hero{padding:120px 0 70px}.hero-panel{margin-top:28px}section{padding:64px 0}.section-heading{font-size:1.7rem}.achievement-stat{border-left:0;border-top:1px solid rgba(255,255,255,.25);padding:18px 0 0;margin-top:22px}}
+  </style>
+  <!-- Final portfolio revision: 23 December 2026 -->
+</head>
+<body>
+<nav class="navbar navbar-expand-lg fixed-top">
+  <div class="container"><a class="navbar-brand" href="#home">CHANDANA P<span>.</span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="mainNav"><ul class="navbar-nav ms-auto">
+      <li class="nav-item"><a class="nav-link" href="#home">Home</a></li><li class="nav-item"><a class="nav-link" href="#about">About</a></li><li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li><li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li><li class="nav-item"><a class="nav-link" href="#certifications">Certifications</a></li><li class="nav-item"><a class="nav-link" href="#achievements">Achievements</a></li><li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+    </ul></div>
+  </div>
+</nav>
+<header class="hero" id="home"><div class="container"><div class="row align-items-center g-5">
+  <div class="col-lg-8"><span class="eyebrow"><i class="fa-solid fa-code"></i> Computer Science Engineering Student</span>
+    <h1>Chandana P</h1><h2>Building skills. Creating practical solutions.</h2>
+    <p class="hero-copy">I am a third-year Computer Science Engineering student at Sapthagiri NPS University. I am developing my skills across programming, software development, data analysis, AI and DevOps, and enjoy learning by building practical projects.</p>
+    <div class="d-flex flex-wrap gap-3"><a class="primary-btn" href="#projects">Explore Projects <i class="fa-solid fa-arrow-right"></i></a><a class="secondary-btn" href="#contact">Get in Touch</a></div>
+    <div class="d-flex gap-3 mt-4"><a class="text-secondary fs-4" href="https://github.com/chandanapchandana480-eng" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a><a class="text-secondary fs-4" href="https://www.linkedin.com/in/chandana-p-3401213a0" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a><a class="text-secondary fs-4" href="mailto:chandanapchandana480@gmail.com" aria-label="Email"><i class="fa-regular fa-envelope"></i></a></div>
+  </div>
+  <div class="col-lg-4"><aside class="hero-panel"><div class="initials">CP</div><h3>Profile Overview</h3>
+    <div class="quick-fact"><i class="fa-solid fa-graduation-cap"></i><span>B.E. Computer Science & Engineering</span></div>
+    <div class="quick-fact"><i class="fa-solid fa-building-columns"></i><span>Sapthagiri NPS University, Bengaluru</span></div>
+    <div class="quick-fact"><i class="fa-regular fa-calendar"></i><span>Third Year · Expected 2028</span></div>
+    <div class="quick-fact"><i class="fa-solid fa-chart-simple"></i><span>CGPA: 8.12</span></div>
+  </aside></div>
+</div></div></header>
+<main>
+<section id="about"><div class="container"><div class="section-kicker">Introduction</div><h2 class="section-heading">About Me</h2><p class="section-intro">A brief overview of my education, interests and learning journey.</p>
+  <div class="row g-4"><div class="col-lg-7"><article class="panel"><div class="icon-heading"><span class="icon-box"><i class="fa-solid fa-user-graduate"></i></span><h3 class="mb-0">Who I Am</h3></div><p>I am a Computer Science Engineering student building a foundation in Python, Java, web technologies, databases, computer networks and data structures and algorithms. I am working to improve my independent coding, logical thinking and problem-solving through regular practice and project work.</p><p class="mt-3">I am interested in software development and Artificial Intelligence, while continuing to explore different areas of computer science and technology.</p></article></div>
+  <div class="col-lg-5"><article class="panel"><div class="icon-heading"><span class="icon-box"><i class="fa-solid fa-school"></i></span><h3 class="mb-0">Education</h3></div><ul class="education-list"><li><span>University</span><strong>Sapthagiri NPS University</strong></li><li><span>Degree</span><strong>B.E. – CSE</strong></li><li><span>Current Year</span><strong>Third Year</strong></li><li><span>CGPA</span><strong>8.12</strong></li><li><span>Expected Graduation</span><strong>2028</strong></li></ul></article></div></div>
+</div></section>
+<section class="soft-section" id="skills"><div class="container"><div class="section-kicker">Technical toolkit</div><h2 class="section-heading">Skills & Technologies</h2><p class="section-intro">A snapshot of the tools, programming languages and computer science subjects I have studied or practised.</p>
+<div class="row g-3">
+ <div class="col-md-6 col-lg-4"><div class="skill-card"><h3><i class="fa-solid fa-code"></i>Programming</h3><div class="chips"><span class="chip">Python</span><span class="chip">Java</span></div></div></div>
+ <div class="col-md-6 col-lg-4"><div class="skill-card"><h3><i class="fa-solid fa-laptop"></i>Web Development</h3><div class="chips"><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span><span class="chip">Bootstrap</span></div></div></div>
+ <div class="col-md-6 col-lg-4"><div class="skill-card"><h3><i class="fa-solid fa-database"></i>Databases</h3><div class="chips"><span class="chip">DBMS</span><span class="chip">SQL</span><span class="chip">MySQL</span></div></div></div>
+ <div class="col-md-6 col-lg-4"><div class="skill-card"><h3><i class="fa-solid fa-diagram-project"></i>Core Computer Science</h3><div class="chips"><span class="chip">Data Structures</span><span class="chip">Algorithms</span><span class="chip">Computer Networks</span></div></div></div>
+ <div class="col-md-6 col-lg-4"><div class="skill-card"><h3><i class="fa-solid fa-screwdriver-wrench"></i>Developer Tools</h3><div class="chips"><span class="chip">Git</span><span class="chip">GitHub</span><span class="chip">VS Code</span><span class="chip">MySQL Workbench</span></div></div></div>
+ <div class="col-md-6 col-lg-4"><div class="skill-card"><h3><i class="fa-solid fa-cloud"></i>DevOps & Monitoring</h3><div class="chips"><span class="chip">Docker</span><span class="chip">Prometheus</span><span class="chip">Grafana</span><span class="chip">Windows Exporter</span></div></div></div>
+</div></div></section>
+<section id="projects"><div class="container"><div class="section-kicker">Selected work</div><h2 class="section-heading">Projects</h2><p class="section-intro">Academic and practical projects that demonstrate my learning across algorithms, web development, databases, data and system monitoring.</p>
+<div class="row g-3">
+ <div class="col-md-6 col-lg-4"><article class="project-card"><div class="project-top"><span class="project-icon"><i class="fa-solid fa-chart-line"></i></span><span class="project-type">DevOps</span></div><h3>CPU Monitoring System</h3><p>A system-monitoring project that collects CPU, memory and disk metrics from a Windows machine and makes them available for monitoring and dashboard visualisation.</p><div class="tech-list">Python · Docker · Prometheus · Grafana · Windows Exporter</div></article></div>
+ <div class="col-md-6 col-lg-4"><article class="project-card"><div class="project-top"><span class="project-icon"><i class="fa-solid fa-traffic-light"></i></span><span class="project-type">Data & Web</span></div><h3>Karnataka Smart Traffic Intelligence</h3><p>A Flask-based project exploring Karnataka geographic datasets and traffic-related information to support route insights and visualisation.</p><div class="tech-list">Python · Flask · GeoJSON · Data Processing · JavaScript</div></article></div>
+ <div class="col-md-6 col-lg-4"><article class="project-card"><div class="project-top"><span class="project-icon"><i class="fa-solid fa-seedling"></i></span><span class="project-type">Data Analysis</span></div><h3>AgroVision AI</h3><p>An agriculture-focused project concept exploring the use of data analysis and visualisation to present useful insights from agricultural information.</p><div class="tech-list">Python · Flask · Data Analysis · Web Technologies</div></article></div>
+ <div class="col-md-6 col-lg-4"><article class="project-card"><div class="project-top"><span class="project-icon"><i class="fa-solid fa-route"></i></span><span class="project-type">Algorithms / DAA</span></div><h3>GPS Navigation Using Dijkstra's Algorithm</h3><p>A graph-based navigation project that calculates a shortest route between locations using distance values in kilometres.</p><div class="tech-list">Python · Dijkstra's Algorithm · Graphs · DSA</div></article></div>
+ <div class="col-md-6 col-lg-4"><article class="project-card"><div class="project-top"><span class="project-icon"><i class="fa-solid fa-bus"></i></span><span class="project-type">DBMS</span></div><h3>Karnataka Travel Booking System</h3><p>A bus-booking system concept involving source and destination selection, bus details, booking information and database storage.</p><div class="tech-list">Python · Flask · MySQL · HTML · CSS · Bootstrap</div></article></div>
+ <div class="col-md-6 col-lg-4"><article class="project-card"><div class="project-top"><span class="project-icon"><i class="fa-solid fa-comments"></i></span><span class="project-type">Application</span></div><h3>Healthcare Chatbot</h3><p>A chatbot project concept designed to provide basic health-related information through a simple conversational interface.</p><div class="tech-list">Python · HTML · CSS · JavaScript</div></article></div>
+ <div class="col-md-6 col-lg-4"><article class="project-card"><div class="project-top"><span class="project-icon"><i class="fa-solid fa-keyboard"></i></span><span class="project-type">Python</span></div><h3>Typing Speed Test</h3><p>A typing practice application concept that measures typing speed and accuracy to support typing improvement.</p><div class="tech-list">Python</div></article></div>
+ <div class="col-md-6 col-lg-4"><article class="project-card"><div class="project-top"><span class="project-icon"><i class="fa-solid fa-keyboard"></i></span><span class="project-type">Application</span></div><h3>Speed Typing Test</h3><p>A timed typing test project with speed measurement and accuracy tracking.</p><div class="tech-list">Java · HTML · CSS · JavaScript</div></article></div>
+ <div class="col-md-6 col-lg-4"><article class="project-card"><div class="project-top"><span class="project-icon"><i class="fa-solid fa-shield-halved"></i></span><span class="project-type">Electronics</span></div><h3>Home Security Alarm System</h3><p>An electronics project concept using sensors and a buzzer to indicate a detected event.</p><div class="tech-list">Basic Electronics · Sensors · Buzzer</div></article></div>
+</div></div></section>
+<section class="soft-section" id="certifications"><div class="container"><div class="section-kicker">Learning & development</div><h2 class="section-heading">Certifications & Workshops</h2><p class="section-intro">Courses and learning activities completed or attended. Issuing organisations are shown where confirmed.</p>
+ <div class="cert-group"><h3 class="cert-group-title">Programming, Data & Technology</h3><div class="row g-3">
+  <div class="col-md-6 col-lg-4"><div class="cert-card"><i class="fa-brands fa-python"></i><div><h4>Python for Data Science</h4><p>Infosys Springboard</p></div></div></div>
+  <div class="col-md-6 col-lg-4"><div class="cert-card"><i class="fa-brands fa-python"></i><div><h4>Python Essentials 1</h4><p>Infosys Springboard</p></div></div></div>
+  <div class="col-md-6 col-lg-4"><div class="cert-card"><i class="fa-solid fa-diagram-project"></i><div><h4>Decision Trees Using Python</h4><p>Issuer to be confirmed</p></div></div></div>
+  <div class="col-md-6 col-lg-4"><div class="cert-card"><i class="fa-solid fa-database"></i><div><h4>Database and SQL</h4><p>Infosys Springboard</p></div></div></div>
+  <div class="col-md-6 col-lg-4"><div class="cert-card"><i class="fa-brands fa-linux"></i><div><h4>Introduction to Linux</h4><p>Linux Foundation</p></div></div></div>
+  <div class="col-md-6 col-lg-4"><div class="cert-card"><i class="fa-solid fa-shield-halved"></i><div><h4>Introduction to Cybersecurity</h4><p>Cisco Networking Academy</p></div></div></div>
+ </div></div>
+ <div class="cert-group"><h3 class="cert-group-title">Cloud, DevOps & Artificial Intelligence</h3><div class="row g-3">
+  <div class="col-md-6 col-lg-4"><div class="cert-card"><i class="fa-solid fa-cloud"></i><div><h4>Azure DevOps</h4><p>Issuer to be confirmed</p></div></div></div>
+  <div class="col-md-6 col-lg-4"><div class="cert-card"><i class="fa-solid fa-wand-magic-sparkles"></i><div><h4>Generative AI Foundations: IT Integration with Generative AI</h4><p>Issuer to be confirmed</p></div></div></div>
+ </div></div>
+ <div class="cert-group"><h3 class="cert-group-title">Professional & Academic Learning</h3><div class="row g-3">
+  <div class="col-md-6 col-lg-4"><div class="cert-card"><i class="fa-solid fa-pen-nib"></i><div><h4>Business Writing</h4><p>Issuer to be confirmed</p></div></div></div>
+  <div class="col-md-6 col-lg-4"><div class="cert-card"><i class="fa-solid fa-bolt"></i><div><h4>BEEE</h4><p>Basic Electrical and Electronics Engineering · Academic certificate</p></div></div></div>
+ </div></div>
+ <div class="cert-group mb-0"><h3 class="cert-group-title">Workshops & Events</h3><div class="row g-3">
+  <div class="col-md-6 col-lg-4"><div class="cert-card"><i class="fa-solid fa-brain"></i><div><h4>AI & Salesforce Workshop</h4><p>Participation certificate received</p></div></div></div>
+  <div class="col-md-6 col-lg-4"><div class="cert-card"><i class="fa-brands fa-github"></i><div><h4>Git and GitHub Workshop</h4><p>Workshop completed</p><div class="status-note">Participation certificate awaited</div></div></div></div>
+  <div class="col-md-6 col-lg-4"><div class="cert-card"><i class="fa-solid fa-people-group"></i><div><h4>ADOBE University Hackathon</h4><p>Participated in the university hackathon</p></div></div></div>
+ </div></div>
+</div></section>
+<section id="achievements"><div class="container"><div class="section-kicker">Recognition</div><h2 class="section-heading">Achievements</h2><p class="section-intro">Highlights from academic project exhibitions and presentations.</p>
+ <div class="achievement"><div class="row align-items-center"><div class="col-md-8"><div class="award-icon"><i class="fa-solid fa-award"></i></div><h3>Project Expo Recognition</h3><p>Three projects were selected for the Project Expo, and I received an award for the Data Analysis and Data Visualization (DADV) project. This experience encouraged me to continue developing projects and presenting technical ideas.</p></div><div class="col-md-4"><div class="achievement-stat"><strong>3</strong><span>Projects selected for Project Expo</span><strong class="mt-3">1</strong><span>Project Expo award received</span></div></div></div></div>
+</div></section>
+<section class="soft-section" id="contact"><div class="container"><div class="section-kicker">Connect</div><h2 class="section-heading">Contact</h2><p class="section-intro">I welcome opportunities to learn, collaborate and contribute to projects or internships.</p>
+ <div class="row g-3"><div class="col-md-4"><div class="contact-item"><i class="fa-regular fa-envelope"></i><div><h3>Email</h3><a href="mailto:chandanapchandana480@gmail.com">chandanapchandana480@gmail.com</a></div></div></div>
+ <div class="col-md-4"><div class="contact-item"><i class="fa-brands fa-github"></i><div><h3>GitHub</h3><a href="https://github.com/chandanapchandana480-eng" target="_blank" rel="noopener">github.com/chandanapchandana480-eng</a></div></div></div>
+ <div class="col-md-4"><div class="contact-item"><i class="fa-brands fa-linkedin"></i><div><h3>LinkedIn</h3><a href="https://www.linkedin.com/in/chandana-p-3401213a0" target="_blank" rel="noopener">linkedin.com/in/chandana-p-3401213a0</a></div></div></div></div>
+</div></section>
+</main>
+<footer><div class="container d-flex flex-wrap justify-content-between gap-2"><p>Designed & developed by Chandana P</p><p>© 2026 Chandana P. All rights reserved.</p></div></footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body></html>
